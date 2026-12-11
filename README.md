@@ -10,7 +10,7 @@ Tenho mais de **4 anos de experiência em TI**, passando por suporte técnico, i
 - 💼 Estagiário de TI na **Polícia Penal do Rio Grande do Sul**.
 - 🌱 Aprofundando conhecimentos em TypeScript, arquitetura de APIs REST e testes automatizados.
 - 📍 Porto Alegre/RS
-- 📫 Contato: [LinkedIn](https://www.linkedin.com/in/SEU-USUARIO) · [E-mail](mailto:nathanwinter107@gmail.com)
+- 📫 Contato: [LinkedIn](https://www.linkedin.com/in/nathan-castiglio-2188b220a/) · [E-mail](mailto:nathanwinter107@gmail.com)
 
 ---
 
